@@ -1,0 +1,7 @@
+3046022100dcfa31f5578de8a6871ad14e010e833daffe615a2f43514da9992320c72d3e4d022100caad4eb90590a771f9bfc537d22de4428a7703186a1d56378b261dcd1bcb02b0
+package=com.example.neocarlight
+versionCode=205
+versionName=2.5
+file=NeoCarLight-Clio3-2.5.apk
+size=6571330
+sha256=a84f401ee72354ca0e30d04174f7d38ed6e29815ba1a0fd8d2488f8339de2bb9
